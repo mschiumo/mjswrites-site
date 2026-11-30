@@ -3,17 +3,17 @@ title: "days missed"
 slug: "days-missed"
 date: 2026-11-26T14:00:00Z
 categories: ["Poetry"]
-excerpt: "i miss the days before i knew so much about climate change, when i believed that the trees swayed just the same on any old day."
+excerpt: "i miss the days before i knew so much about climate change, when i sincerely believed that the trees swayed just the same on any old day."
 heroImage: "/images/days-missed.jpg"
 ---
 
 i miss the days before i knew so much about climate change  
 
-when i believed that the trees swayed just the same on any old day  
+when i sincerely believed that the trees swayed just the same on any old day  
 
 i miss the days before i had to declare myself a poet  
 
-when it was just something that poured from my soul without a purpose or a need for attention  
+when it was just something that poured from my soul without a purpose  
 
 i miss the days when life seemed simpler  
 
