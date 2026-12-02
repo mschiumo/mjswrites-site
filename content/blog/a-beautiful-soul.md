@@ -13,7 +13,7 @@ if it costs me the acclaim and exorbitance, so be it
 
 i will not arrive upon my death bed enrobed in excess,  
 
-not reach my resting place enshrined in greed  
+nor reach my resting place enshrined in greed  
 
 my fate was set before me by principles instilled  
 
