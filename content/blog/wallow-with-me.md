@@ -13,4 +13,4 @@ and envy welled within me like the rage of the sea
 
 had my hands not been outstretched, just as theirs were?  
 
-soon, i no longer concerned myself with the light, but chose to ensure that everyone else would wallow with me in the darkness  
+soon, i no longer concerned myself with the light, but chose to ensure that everyone else should wallow with me in the darkness  
