@@ -13,6 +13,6 @@ and envy welled within me like the rage of the sea
 
 had my hands not been outstretched, just as theirs were?  
 
-soon, i no longer concerned myself with the light,  
+soon, i no longer concerned myself with the light...  
 
-but with ensuring that everyone wallowed along with me in the darkness  
+only with ensuring that everyone wallowed along with me in the darkness  
