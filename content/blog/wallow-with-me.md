@@ -15,4 +15,4 @@ had my hands not been outstretched, just as theirs were?
 
 soon, i no longer concerned myself with the light,  
 
-but chose to ensure that everyone else should wallow with me in the darkness  
+but with ensuring that everyone wallowed along with me in the darkness  
