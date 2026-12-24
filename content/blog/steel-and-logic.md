@@ -38,5 +38,5 @@ but it must not be said that i did not wage war within myself to keep this spiri
 and, one day,  
 when the world craves  
 the words of my soul once more,  
-i pray they will not be sequestered to wallow away  
+i pray they will not be condemned to wallow away  
 in steel and logic  
